@@ -1,0 +1,8 @@
+{
+  "name": "BioTutor AI",
+  "description": "An advanced Biology study companion featuring RAG-enhanced tutoring, visual analysis, image generation, and voice synthesis for secondary school learners.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
